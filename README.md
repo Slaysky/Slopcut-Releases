@@ -31,7 +31,7 @@ npm run release       # or scripts\release.bat
 
 - **Tests** start SlopCut in test mode with a temporary settings folder (your real settings are never touched), make their own test media with ffmpeg, run `tests/suite.js` inside the app and exit with an error code if anything failed.
 - **Release** checks that everything is committed and the version in `package.json` is new, runs the tests and type check, builds, then (after asking) pushes and creates the GitHub release with the installer and portable exe. It needs the GitHub CLI (`gh auth login`); `npm run release -- --dry-run` shows what would happen.
-- **Updates**: SlopCut checks the latest `Huskslay/SlopCut` release on start (Settings can turn that off). An installed copy can download and run the new installer (**Update now**); the portable exe gets a link to the release page. This needs the repository to be public, with releases tagged `vX.Y.Z` and the setup exe attached.
+- **Updates**: SlopCut checks the latest release on [`Slaysky/Slopcut-Releases`](https://github.com/Slaysky/Slopcut-Releases/releases) on start (Settings can turn that off). An installed copy can download and run the new installer (**Update now**); the portable exe gets a link to the release page. This needs the repository to be public, with releases tagged `vX.Y.Z` and the setup exe attached.
 
 ## Features
 
